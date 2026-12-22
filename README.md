@@ -1,4 +1,4 @@
-# Helpers Repository
+# Helpers
 
 A collection of useful scripts, tools, and utilities organized by platform.
 
