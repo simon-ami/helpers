@@ -14,24 +14,22 @@ helpers/
     └── zen-browser-workspace-animation-disable/  # Zen Browser animation disabler
 ```
 
-## Linux Helpers
+## Linux
 
-### Touchscreen Toggle
-**Path:** `linux/touchscreen-toggle/`
+| Project | Description |
+| --- | --- |
+| [Touchscreen Toggle](linux/touchscreen-toggle/) | Complete solution for toggling touchscreen input on Ubuntu systems. |
 
-Complete solution for toggling touchscreen input on Ubuntu systems.
-
-## Windows Helpers
+## Windows
 
 *Coming soon...*
 
-## Universal Helpers
+## Universal
 
-### Zen Browser - Disable Workspace Switching Animations
-**Path:** `universal/zen-browser-workspace-animation-disable/`
-
-Disables the sliding animations when switching between workspaces in Zen Browser's sidebar. Works across all platforms (Linux, Windows, macOS).
+| Project | Description |
+| --- | --- |
+| [Zen Browser - Disable Workspace Switching Animations](universal/zen-browser-workspace-animation-disable/) | Disables the sliding animations when switching between workspaces in Zen Browser's sidebar. Works across all platforms (Linux, Windows, macOS). |
 
 ## License
 
-Individual projects may have their own licenses. Check project-specific documentation.
+Individual projects may have their own licenses.
