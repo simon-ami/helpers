@@ -28,7 +28,11 @@ cp scripts/touchscreen-toggle.sh ~/
 cp scripts/touchscreen-toggle-desktop.sh ~/
 cp desktop-files/touchscreen-toggle.desktop ~/.local/share/applications/
 cp desktop-files/touchscreen-toggle.desktop ~/Desktop/
-cp assets/finger-touch.png ~/Downloads/
+cp ../assets/finger-touch.png ~/Downloads/
+
+# The files contain my home directory, replace it with yours
+sed -i "s|/home/simon|$HOME|g" ~/touchscreen-toggle.sh ~/touchscreen-toggle-desktop.sh \
+  ~/.local/share/applications/touchscreen-toggle.desktop ~/Desktop/touchscreen-toggle.desktop
 
 # Make scripts executable
 chmod +x ~/touchscreen-toggle.sh

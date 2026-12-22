@@ -1,34 +1,13 @@
 # Helpers
 
-A collection of useful scripts, tools, and utilities organized by platform.
+Small fixes I needed at some point. Each folder works on its own and has its own README.
 
-## Structure
+| Tool | What it does | Tested on |
+| --- | --- | --- |
+| [Touchscreen Toggle](touchscreen-toggle/) | Turns touchscreen input off and on again. The touchpad keeps working. | Ubuntu 22.04 and 24.04, Arch Linux with Hyprland 0.51.1 |
+| [Zen Browser: no workspace animation](zen-browser-workspace-animation-disable/) | Removes the sliding animation when you switch workspaces. | Zen Browser on Ubuntu, July 2025 |
 
-```
-helpers/
-├── README.md          # This file
-├── linux/             # Linux-specific helpers
-│   └── touchscreen-toggle/  # Ubuntu touchscreen toggle solution
-├── windows/           # Windows-specific helpers
-└── universal/         # Cross-platform helpers
-    └── zen-browser-workspace-animation-disable/  # Zen Browser animation disabler
-```
-
-## Linux
-
-| Project | Description |
-| --- | --- |
-| [Touchscreen Toggle](linux/touchscreen-toggle/) | Complete solution for toggling touchscreen input on Ubuntu systems. |
-
-## Windows
-
-*Coming soon...*
-
-## Universal
-
-| Project | Description |
-| --- | --- |
-| [Zen Browser - Disable Workspace Switching Animations](universal/zen-browser-workspace-animation-disable/) | Disables the sliding animations when switching between workspaces in Zen Browser's sidebar. Works across all platforms (Linux, Windows, macOS). |
+I don't update these regularly. The Zen fix depends on browser internals and may stop working after a Zen update.
 
 ## License
 
