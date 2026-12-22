@@ -28,6 +28,9 @@ cp desktop-files/touchscreen-toggle.desktop ~/.local/share/applications/
 mkdir -p ~/.local/share/applications/icons/
 cp ../assets/finger-touch.png ~/.local/share/applications/icons/
 
+# The desktop file contains my home directory, replace it with yours
+sed -i "s|/home/simon|$HOME|g" ~/.local/share/applications/touchscreen-toggle.desktop
+
 # Update desktop database
 update-desktop-database ~/.local/share/applications/
 ```
